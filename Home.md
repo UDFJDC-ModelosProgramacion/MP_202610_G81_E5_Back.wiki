@@ -1,10 +1,14 @@
 # Nombre del Equipo
 Más o menos SOLID
 # Integrantes
-1. Daniel Martínez Gil 20241020096 (Líder) dammartinezg@udistrital.edu.co
-2. Johan Santiago Rincón Arévalo 20241020043 josrincona@udistrital.edu.co
-3. Dylan David Silva Orrego 20242020130 ddsilvao@udistrital.edu.co
-4. Daniel Ricardo Cruz Ramírez 20201020085 drcruzr@udistrital.edu.co
+
+| Nombre | Codigo | Correo |
+|--------|------|----------|
+| Daniel Martínez Gil (Líder) | 20241020096 | dammartinezg@udistrital.edu.co |
+| Johan Santiago Rincón Arévalo | 20241020043 | josrincona@udistrital.edu.co |
+| Dylan David Silva Orrego | 20242020130 | ddsilvao@udistrital.edu.co | 
+| Daniel Ricardo Cruz Ramírez | 20201020085 | drcruzr@udistrital.edu.co |   
+
 # Entregas
 
 * [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
