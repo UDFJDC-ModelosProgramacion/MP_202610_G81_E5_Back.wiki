@@ -9,6 +9,8 @@ Más o menos SOLID
 
 * [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
 * [Diagramas en Conjunto](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-conjunto)
+* [Lanzamiento del ciclo](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Lanzamiento-del-ciclo)
+
 
 ***
 # Reglas de funcionamiento
