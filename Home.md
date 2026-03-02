@@ -1,3 +1,5 @@
+## Nombre del Equipo
+Más o menos SOLID
 # Integrantes
 1. Daniel Martínez Gil 20241020096 (Líder) dammartinezg@udistrital.edu.co
 2. Johan Santiago Rincón Arévalo 20241020043 josrincona@udistrital.edu.co
