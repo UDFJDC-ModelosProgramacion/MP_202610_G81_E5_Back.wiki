@@ -1,4 +1,4 @@
-## UML Individual
+## UML Individual Daniel Martínez
 
 
 ![UML Individual](https://github.com/user-attachments/assets/f5b4fb6d-a676-4d29-b256-bf6e63687055)
