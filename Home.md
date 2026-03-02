@@ -7,6 +7,7 @@ Más o menos SOLID
 4. Daniel Ricardo Cruz Ramírez 20201020085 drcruzr@udistrital.edu.co
 # Entregas
 [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
+
 [Diagramas en Conjunto](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-conjunto)
 
 ***
