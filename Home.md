@@ -6,9 +6,9 @@ Más o menos SOLID
 3. Dylan David Silva Orrego 20242020130 ddsilvao@udistrital.edu.co
 4. Daniel Ricardo Cruz Ramírez 20201020085 drcruzr@udistrital.edu.co
 # Entregas
-[Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
 
-[Diagramas en Conjunto](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-conjunto)
+* [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
+* [Diagramas en Conjunto](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-conjunto)
 
 ***
 # Reglas de funcionamiento
