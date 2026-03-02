@@ -6,7 +6,7 @@ Más o menos SOLID
 3. Dylan David Silva Orrego 20242020130 ddsilvao@udistrital.edu.co
 4. Daniel Ricardo Cruz Ramírez 20201020085 drcruzr@udistrital.edu.co
 # Entregas
-[text](url)
+[UML Parejas](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-Daniel-Martinez-y-Juan-Paez)
 ***
 # Reglas de funcionamiento
 1. Respeto ante todo:
