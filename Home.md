@@ -5,6 +5,8 @@ Más o menos SOLID
 2. Johan Santiago Rincón Arévalo 20241020043 josrincona@udistrital.edu.co
 3. Dylan David Silva Orrego 20242020130 ddsilvao@udistrital.edu.co
 4. Daniel Ricardo Cruz Ramírez 20201020085 drcruzr@udistrital.edu.co
+# Entregas
+[text](url)
 ***
 # Reglas de funcionamiento
 1. Respeto ante todo:
