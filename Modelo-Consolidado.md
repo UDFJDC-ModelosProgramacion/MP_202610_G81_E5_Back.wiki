@@ -1,5 +1,6 @@
 ## UML Consolidado
-<img width="1529" height="1754" alt="DiagramaPetsGrupo5" src="https://github.com/user-attachments/assets/9adb5a21-f00c-4d5e-8f57-ae35379b5c91" />
+
+<img width="1529" height="1754" alt="DiagramaPetsGrupo5" src="https://github.com/user-attachments/assets/5f8216f9-62bb-44c9-877a-4a86c97e35d4" />
 
 
 ## Glosario y Preguntas
