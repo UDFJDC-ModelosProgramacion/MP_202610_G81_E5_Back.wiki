@@ -18,7 +18,7 @@ Más o menos SOLID
 
 # Patrones
 
-* [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
+* [Observer](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Justificaci%C3%B3n-del-patr%C3%B3n-Observer)
 
 ***
 # Reglas de funcionamiento
