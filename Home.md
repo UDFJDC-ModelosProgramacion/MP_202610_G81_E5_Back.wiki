@@ -16,6 +16,10 @@ Más o menos SOLID
 * [Lanzamiento del Ciclo](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Lanzamiento-del-ciclo)
 * [Modelo Consolidado](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Modelo-Consolidado)
 
+# Patrones
+
+* [Diagramas Individuales](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Diagrama-de-clases-individual)
+
 ***
 # Reglas de funcionamiento
 1. Respeto ante todo:
