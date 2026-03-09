@@ -5,12 +5,12 @@
 |  Adopter| Create |  | Santiago Rincon |
 |  Adopter| Update |  | Santiago Rincon |
 |  Adopter| Delete|  | Santiago Rincon|
-| AdoptionProcess | Create |  | Dylan Silva |
-| AdoptionProcess | Update |  | Dylan Silva  |
-| AdoptionProcess | Delete |  | Dylan Silva  |
-| AdoptionRequest | Create |  | Dylan Silva  |
-| AdoptionRequest | Update |  | Dylan Silva  |
-| AdoptionRequest | Delete |  | Dylan Silva  |
+| AdoptionRequest | Create | Adopter no debe tener otro request pendiente y la id de la mascota debe ser valida (que esté libre o exista) | Dylan Silva  |
+| AdoptionRequest | Update | AdoptionProcess aún no habrá empezado o hace falta información de Adopter  | Dylan Silva  |
+| AdoptionRequest | Delete | AdoptionProcess debe terminar su ciclo de vida | Dylan Silva  |
+| AdoptionProcess | Create | El status de AdoptionRequest debe estar aprobado y un veterinario debe estar libre | Dylan Silva |
+| AdoptionProcess | Update | Veterinario aprueba/rechaza la petición | Dylan Silva  |
+| AdoptionProcess | Delete | El status del proceso debe estar cerrado/aprobado y sin uso en otras clases | Dylan Silva  |
 | Event | Create |  | Daniel Martinez |
 | Event | Update |  | Daniel Martinez |
 | Event | Delete |  | Daniel Martinez |
@@ -26,9 +26,9 @@
 | Shelter | Create |  | Daniel Martinez |
 | Shelter | Update |  | Daniel Martinez |
 | Shelter | Delete |  | Daniel Martinez |
-| TrialCohabitation | Create |  | Dylan Silva  |
-| TrialCohabitation | Update |  |Dylan Silva   |
-| TrialCohabitation | Delete |  | Dylan Silva  |
+| TrialCohabitation | Create | AdoptionRequest habrá sido aprobada | Dylan Silva  |
+| TrialCohabitation | Update | El adoptante decide acabar el periodo de cohabitación antes de tiempo | Dylan Silva   |
+| TrialCohabitation | Delete | Status debe aparecer como terminado | Dylan Silva  |
 | TypeLE | Create |  |Daniel Cruz  |
 | TypeLE | Update |  |Daniel Cruz  |
 | TypeLE | Delete |  |Daniel Cruz  |
