@@ -14,27 +14,29 @@
 | Event | Create |  | Daniel Martinez |
 | Event | Update |  | Daniel Martinez |
 | Event | Delete |  | Daniel Martinez |
-| LifeEvent | Create |  | Daniel Cruz |
-| LifeEvent | Update |  | Daniel Cruz |
-| LifeEvent | Delete |  | Daniel Cruz |
+| LifeEvent | Create | Los atributos no deben ser nulos| Daniel Cruz |
+| LifeEvent | Update | El tipo de evento debe seguir existiendo en el la clase TypeLE| Daniel Cruz |
+| LifeEvent | Delete | No se puede borrar si es el primer LifeEvent de la mascota | Daniel Cruz |
 | MedicalRecord | Create |  | Daniel Martinez |
 | MedicalRecord | Update |  |Daniel Martinez |
 | MedicalRecord | Delete |  |Daniel Martinez |
-| Pet | Create |  | Daniel Cruz |
-| Pet | Update |  | Daniel Cruz |
-| Pet | Delete |  | Daniel Cruz |
+| Pet | Create | El nombre de la mascota no puede ser nulo | Daniel Cruz |
+| Pet | Create | La edad debe ser mayor o igual a 0 | Daniel Cruz |
+| Pet | Create | Debe crearse un LifeEvent de como llegó al refugio| Daniel Cruz |
+| Pet | Update | Al cambiar el atributo "status" a Adopted, se debe comprobar el AdoptionProcess más actual | Daniel Cruz |
+| Pet | Delete | No se puede borrar una mascota que tenga un AdoptionProcess o AdoptionRequest activos | Daniel Cruz |
 | Shelter | Create |  | Daniel Martinez |
 | Shelter | Update |  | Daniel Martinez |
 | Shelter | Delete |  | Daniel Martinez |
 | TrialCohabitation | Create | AdoptionRequest habrá sido aprobada | Dylan Silva  |
 | TrialCohabitation | Update | El adoptante decide acabar el periodo de cohabitación antes de tiempo | Dylan Silva   |
 | TrialCohabitation | Delete | Status debe aparecer como terminado | Dylan Silva  |
-| TypeLE | Create |  |Daniel Cruz  |
-| TypeLE | Update |  |Daniel Cruz  |
-| TypeLE | Delete |  |Daniel Cruz  |
+| TypeLE | Create | El nombre del tipo de evento debe ser único |Daniel Cruz  |
+| TypeLE | Update | El nombre debe seguir siendo único |Daniel Cruz  |
+| TypeLE | Delete | No se puede eliminar si existen LifeEvent asociados al tipo |Daniel Cruz  |
 | Veterinarian | Create |  | Santiago Rincon |
 | Veterinarian | Update |  | Santiago Rincon |
 | Veterinarian | Delete |  | Santiago Rincon |
-| MedicalRecord to Veterinarian| Create|  | Santiago Rincon |
+| MedicalRecord to Veterinarian| Create| | Santiago Rincon |
 | MedicalRecord to Veterinarian| Update|  | Santiago Rincon |
 | MedicalRecord to Veterinarian| Delete |  | Santiago Rincon |
