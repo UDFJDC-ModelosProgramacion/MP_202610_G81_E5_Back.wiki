@@ -15,6 +15,7 @@
 | Event | Update |  | Daniel Martinez |
 | Event | Delete |  | Daniel Martinez |
 | LifeEvent | Create | Los atributos no deben ser nulos| Daniel Cruz |
+| LifeEvent | Create | La mascota asociada debe existir| Daniel Cruz |
 | LifeEvent | Update | El tipo de evento debe seguir existiendo en el la clase TypeLE| Daniel Cruz |
 | LifeEvent | Delete | No se puede borrar si es el primer LifeEvent de la mascota | Daniel Cruz |
 | MedicalRecord | Create |  | Daniel Martinez |
