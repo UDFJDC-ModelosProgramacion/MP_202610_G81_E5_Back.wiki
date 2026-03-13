@@ -23,7 +23,7 @@
 | MedicalRecord | Delete | No se puede eliminar si existen mascotas asociadas a él |Daniel Martinez |
 | Pet | Create | El nombre de la mascota no puede ser nulo | Daniel Cruz |
 | Pet | Create | La edad debe ser mayor o igual a 0 | Daniel Cruz |
-| Pet | Update | Al cambiar el atributo "status" a Adopted, se debe comprobar el AdoptionProcess más actual | Daniel Cruz |
+| Pet | Update | El refugio de la mascota debe existir y el adoptante de ser el caso | Daniel Cruz |
 | Pet | Delete | No se puede borrar una mascota que tenga un AdoptionProcess o AdoptionRequest activos | Daniel Cruz |
 | Shelter | Create |  | Daniel Martinez |
 | Shelter | Update |  | Daniel Martinez |
