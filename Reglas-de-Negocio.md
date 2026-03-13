@@ -25,7 +25,7 @@
 | Pet | Create | La edad debe ser mayor o igual a 0 | Daniel Cruz |
 | Pet | Update | El refugio de la mascota debe existir y el adoptante de ser el caso | Daniel Cruz |
 | Pet | Update | La mascota debe pertemecer a un refugio o a un adoptante| Daniel Cruz |
-| Pet | Delete | No se puede borrar una mascota que tenga un AdoptionProcess o AdoptionRequest activos | Daniel Cruz |
+| Pet | Delete | No se puede borrar una mascota que tenga un AdoptionProcess| Daniel Cruz |
 | Shelter | Create |  | Daniel Martinez |
 | Shelter | Update |  | Daniel Martinez |
 | Shelter | Delete | No se puede eliminar un refugio con procesos activos  | Daniel Martinez |
