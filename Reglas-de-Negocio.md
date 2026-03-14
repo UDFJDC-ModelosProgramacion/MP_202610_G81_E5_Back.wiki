@@ -9,7 +9,8 @@
 | AdoptionRequest | Create | La id de la mascota debe ser valida (que esté libre o exista) | Dylan Silva  |
 | AdoptionRequest | Update | AdoptionProcess aún no habrá empezado o hace falta información de Adopter  | Dylan Silva  |
 | AdoptionRequest | Delete | AdoptionProcess debe terminar su ciclo de vida | Dylan Silva  |
-| AdoptionProcess | Create | El status de AdoptionRequest debe estar aprobado y un veterinario debe estar libre | Dylan Silva |
+| AdoptionProcess | Create | El status de AdoptionRequest debe estar aprobado | Dylan Silva |
+| AdoptionProcess | Create | Debe existir un veterinario libre | Dylan Silva |
 | AdoptionProcess | Update | Veterinario aprueba o rechaza la petición | Dylan Silva  |
 | AdoptionProcess | Delete | El status del AdoptionProcess debe estar cerrado/aprobado  | Dylan Silva  |
 | AdoptionProcess | Delete | El status de TrialCohabitation debe estar cerrado/aprobado  | Dylan Silva  |
