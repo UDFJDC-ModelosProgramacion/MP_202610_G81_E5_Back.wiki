@@ -29,7 +29,7 @@
 | Shelter | Create |  | Daniel Martinez |
 | Shelter | Update |  | Daniel Martinez |
 | Shelter | Delete | No se puede eliminar un refugio con procesos activos  | Daniel Martinez |
-| TrialCohabitation | Create | AdoptionRequest habrá sido aprobada | Dylan Silva  |
+| TrialCohabitation | Create | AdoptionProcess habrá sido aprobada | Dylan Silva  |
 | TrialCohabitation | Update | El adoptante decide acabar el periodo de cohabitación antes de tiempo | Dylan Silva   |
 | TrialCohabitation | Delete | Status debe aparecer como terminado | Dylan Silva  |
 | TypeLE | Create | El nombre del tipo de evento debe ser único |Daniel Cruz  |
