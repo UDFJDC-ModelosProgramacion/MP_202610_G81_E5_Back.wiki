@@ -5,12 +5,14 @@
 |  Adopter| Create |  | Santiago Rincon |
 |  Adopter| Update |  | Santiago Rincon |
 |  Adopter| Delete|  | Santiago Rincon|
-| AdoptionRequest | Create | Adopter no debe tener otro request pendiente y la id de la mascota debe ser valida (que esté libre o exista) | Dylan Silva  |
+| AdoptionRequest | Create | Adopter no debe tener otro request pendiente | Dylan Silva  |
+| AdoptionRequest | Create | La id de la mascota debe ser valida (que esté libre o exista) | Dylan Silva  |
 | AdoptionRequest | Update | AdoptionProcess aún no habrá empezado o hace falta información de Adopter  | Dylan Silva  |
 | AdoptionRequest | Delete | AdoptionProcess debe terminar su ciclo de vida | Dylan Silva  |
 | AdoptionProcess | Create | El status de AdoptionRequest debe estar aprobado y un veterinario debe estar libre | Dylan Silva |
-| AdoptionProcess | Update | Veterinario aprueba/rechaza la petición | Dylan Silva  |
-| AdoptionProcess | Delete | El status del proceso debe estar cerrado/aprobado y sin uso en otras clases | Dylan Silva  |
+| AdoptionProcess | Update | Veterinario aprueba o rechaza la petición | Dylan Silva  |
+| AdoptionProcess | Delete | El status del AdoptionProcess debe estar cerrado/aprobado  | Dylan Silva  |
+| AdoptionProcess | Delete | El status de TrialCohabitation debe estar cerrado/aprobado  | Dylan Silva  |
 | Event | Create | Los atributos no deben ser nulo | Daniel Martinez |
 | Event | Update | No se puede actualizar un evento si está en curso | Daniel Martinez |
 | Event | Delete |No se puede eliminar un evento en curso| Daniel Martinez |
