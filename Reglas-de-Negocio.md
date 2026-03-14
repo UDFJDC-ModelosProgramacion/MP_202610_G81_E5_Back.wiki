@@ -2,9 +2,9 @@
 
 | Entity/Association| Metodo | Regla | Responsable|
 |--------|--------|--------|--------|
-|  Adopter| Create |  | Santiago Rincon |
-|  Adopter| Update |  | Santiago Rincon |
-|  Adopter| Delete|  | Santiago Rincon|
+|  Adopter| Create | Adopter debe tener un documento de identificación único en el sistema. | Santiago Rincon |
+|  Adopter| Update | El documento de identificación de adopter no puede modificarse una vez registrado.  | Santiago Rincon |
+|  Adopter| Delete| No se puede eliminar un adopter si tiene solicitudes de adopción registradas.  | Santiago Rincon|
 | AdoptionRequest | Create | Adopter no debe tener otro request pendiente | Dylan Silva  |
 | AdoptionRequest | Create | La id de la mascota debe ser valida (que esté libre o exista) | Dylan Silva  |
 | AdoptionRequest | Update | AdoptionProcess aún no habrá empezado o hace falta información de Adopter  | Dylan Silva  |
@@ -38,9 +38,9 @@
 | TypeLE | Create | El nombre del tipo de evento debe ser único |Daniel Cruz  |
 | TypeLE | Update | El nombre debe seguir siendo único |Daniel Cruz  |
 | TypeLE | Delete | No se puede eliminar si existen LifeEvent asociados al tipo |Daniel Cruz  |
-| Veterinarian | Create |  | Santiago Rincon |
-| Veterinarian | Update |  | Santiago Rincon |
-| Veterinarian | Delete |  | Santiago Rincon |
-| MedicalRecord to Veterinarian| Create| | Santiago Rincon |
-| MedicalRecord to Veterinarian| Update|  | Santiago Rincon |
-| MedicalRecord to Veterinarian| Delete |  | Santiago Rincon |
+| Veterinarian | Create | El veterinario debe tener un número de licencia profesional único | Santiago Rincon |
+| Veterinarian | Update | No se puede actualizar un veterinario si está asignado a un proceso de adopción activo | Santiago Rincon |
+| Veterinarian | Delete | No se puede eliminar un veterinario si tiene historiales médicos asociados | Santiago Rincon |
+| MedicalRecord to Veterinarian| Create| Debe existir una mascota registrada y un veterinario válido para crear el historial médico | Santiago Rincon |
+| MedicalRecord to Veterinarian| Update| Solo se pueden modificar diagnóstico y tratamiento, no la mascota ni el veterinario asociado | Santiago Rincon |
+| MedicalRecord to Veterinarian| Delete | No se puede eliminar un historial médico si está asociado a un proceso de adopción activo | Santiago Rincon |
