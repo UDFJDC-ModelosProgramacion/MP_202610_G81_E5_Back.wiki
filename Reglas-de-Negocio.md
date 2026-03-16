@@ -22,15 +22,15 @@
 | LifeEvent | Update | El tipo de evento debe seguir existiendo en el la clase TypeLE| Daniel Cruz |
 | LifeEvent | Delete | No se puede borrar si es el primer LifeEvent de la mascota | Daniel Cruz |
 | MedicalRecord | Create | Los atributos no deben ser nulos | Daniel Martinez |
-| MedicalRecord | Update |  |Daniel Martinez |
+| MedicalRecord | Update | No se puede modificar la mascota asociada al historial médico. |Daniel Martinez |
 | MedicalRecord | Delete | No se puede eliminar si existen mascotas asociadas a él |Daniel Martinez |
 | Pet | Create | El nombre de la mascota no puede ser nulo | Daniel Cruz |
 | Pet | Create | La edad debe ser mayor o igual a 0 | Daniel Cruz |
 | Pet | Update | El refugio de la mascota debe existir y el adoptante de ser el caso | Daniel Cruz |
 | Pet | Update | La mascota debe pertemecer a un refugio o a un adoptante| Daniel Cruz |
 | Pet | Delete | No se puede borrar una mascota que tenga un AdoptionProcess| Daniel Cruz |
-| Shelter | Create |  | Daniel Martinez |
-| Shelter | Update |  | Daniel Martinez |
+| Shelter | Create | Los atributos no deben ser nulos y el nombre debe ser único | Daniel Martinez |
+| Shelter | Update | No se puede modificar la ubicación (dirección) si el refugio tiene mascotas asignadas | Daniel Martinez |
 | Shelter | Delete | No se puede eliminar un refugio con procesos activos  | Daniel Martinez |
 | TrialCohabitation | Create | AdoptionProcess habrá sido aprobada | Dylan Silva  |
 | TrialCohabitation | Update | La fecha final nueva debe ser diferente a la fecha final antigua | Dylan Silva   |
