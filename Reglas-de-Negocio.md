@@ -1,4 +1,4 @@
-## Error en la Relación JPA
+## Relación JPA
 
 | Entity/Association| Metodo | Regla | Responsable|
 |--------|--------|--------|--------|
