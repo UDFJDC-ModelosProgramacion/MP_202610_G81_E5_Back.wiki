@@ -1,7 +1,7 @@
 ## Reparto de Diseño API
 
 | Clase | Responsable|
-|--------|--------|--------|--------|
+|--------|--------|
 | Adopter| Santiago Rincon |
 | AdoptionRequest | Dylan Silva  |
 | AdoptionProcess | Dylan Silva |
