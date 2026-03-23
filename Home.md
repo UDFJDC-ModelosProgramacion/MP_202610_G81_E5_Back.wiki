@@ -16,6 +16,7 @@ Más o menos SOLID
 * [Lanzamiento del Ciclo](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Lanzamiento-del-ciclo)
 * [Modelo Consolidado](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Modelo-Consolidado)
 * [Reglas de Negocio](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Reglas-de-Negocio)
+* [Diseño API](https://github.com/UDFJDC-ModelosProgramacion/MP_202610_G81_E5_Back/wiki/Dise%C3%B1o-API)
 
 # Patrones
 
