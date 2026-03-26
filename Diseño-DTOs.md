@@ -9,16 +9,8 @@ Y se dividieron la elaboración de estas clases de la siguiente manera
 
 | Clase | Responsable|
 |--------|--------|
-| Adopter| Santiago Rincon |
-| AdoptionRequest | Dylan Silva  |
-| AdoptionProcess | Dylan Silva |
-| Event | Daniel Martinez |
 | LifeEventDTO| Daniel Cruz |
-| MedicalRecord | Daniel Martinez |
 | PetDTO | Daniel Cruz |
-| PetDetailDTO | Daniel Cruz |
-| Shelter | Daniel Martinez |
-| TrialCohabitation | Dylan Silva  |
+| PetDetailsDTO | Daniel Cruz |
 | TypeLEDTO |Daniel Cruz  |
 | TypeLEDetailsDTO |Daniel Cruz  |
-| Veterinarian | Santiago Rincon |
