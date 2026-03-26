@@ -15,7 +15,8 @@ Y se dividieron la elaboración de estas clases de la siguiente manera
 | Event | Daniel Martinez |
 | LifeEventDTO| Daniel Cruz |
 | MedicalRecord | Daniel Martinez |
-| Pet | Daniel Cruz |
+| PetDTO | Daniel Cruz |
+| PetDetailDTO | Daniel Cruz |
 | Shelter | Daniel Martinez |
 | TrialCohabitation | Dylan Silva  |
 | TypeLEDTO |Daniel Cruz  |
