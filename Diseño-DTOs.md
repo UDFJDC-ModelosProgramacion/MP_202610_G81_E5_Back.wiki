@@ -14,3 +14,6 @@ Y se dividieron la elaboración de estas clases de la siguiente manera
 | PetDetailsDTO | Daniel Cruz |
 | TypeLEDTO |Daniel Cruz  |
 | TypeLEDetailsDTO |Daniel Cruz  |
+| TrialCohabitationDTO | Dylan Silva  |
+| AdoptionProcessDTO | Dylan Silva  |
+| AdoptionRequestDTO | Dylan Silva  |
