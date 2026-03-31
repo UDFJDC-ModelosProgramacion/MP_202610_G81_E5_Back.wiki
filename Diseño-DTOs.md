@@ -11,7 +11,7 @@ Y se dividieron la elaboración de estas clases de la siguiente manera
 |--------|--------|
 | LifeEventDTO| Daniel Cruz |
 | PetDTO | Daniel Cruz |
-| PetDetailsDTO | Daniel Cruz |
+| PetDetailDTO | Daniel Cruz |
 | TypeLEDTO |Daniel Cruz  |
 | TypeLEDetailsDTO |Daniel Cruz  |
 | TrialCohabitationDTO | Dylan Silva  |
